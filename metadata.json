@@ -1,0 +1,6 @@
+{
+  "name": "Project A³",
+  "description": "Customer-to-Product Intelligence Platform connecting reviews, cases, sentinel AI analysis, and engineering issues",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
